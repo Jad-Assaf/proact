@@ -4,7 +4,7 @@ import "./modern.css";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import StructuredData from "../components/StructuredData";
-import { organizationSchema, websiteSchema } from "../lib/seo";
+import { organizationSchema, siteUrl, websiteSchema } from "../lib/seo";
 
 const headingFont = Syne({
   subsets: ["latin"],
@@ -42,7 +42,7 @@ export const metadata = {
   icons: {
     icon: "/assets/images/favicon/favicon.png",
   },
-  metadataBase: new URL("https://proact.om"),
+  metadataBase: new URL(siteUrl),
 };
 
 export default function RootLayout({ children }) {

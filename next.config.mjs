@@ -5,8 +5,8 @@ const nextConfig = {
     return [
       {
         source: "/:path*",
-        has: [{ type: "host", value: "www\\.proact\\.om" }],
-        destination: "https://proact.om/:path*",
+        has: [{ type: "host", value: "proact\\.om" }],
+        destination: "https://www.proact.om/:path*",
         permanent: true,
       },
       {
