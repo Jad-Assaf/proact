@@ -4,6 +4,12 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        source: "/:path*",
+        has: [{ type: "host", value: "www\\.proact\\.om" }],
+        destination: "https://proact.om/:path*",
+        permanent: true,
+      },
+      {
         source: "/index-2",
         destination: "/",
         permanent: true,

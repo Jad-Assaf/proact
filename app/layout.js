@@ -1,5 +1,6 @@
 import { Manrope, Syne } from "next/font/google";
 import "./globals.css";
+import "./modern.css";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import StructuredData from "../components/StructuredData";
