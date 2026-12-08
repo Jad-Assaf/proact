@@ -23,8 +23,6 @@
   --pg-radius-sm: 12px;
   --pg-head: var(--font-heading, 'Syne'), 'Syne', system-ui, sans-serif;
   --pg-body: var(--font-body, 'Manrope'), 'Manrope', system-ui, sans-serif;
-  /* Space reserved for the floating ProAct header. Adjust if the header height changes. */
-  --pg-header-offset: 112px;
 
   background: var(--pg-bg);
   color: var(--pg-text);
@@ -41,7 +39,6 @@
 /* ---------- Sub navigation ---------- */
 .pg-subnav {
   background: var(--pg-dark);
-  padding-top: var(--pg-header-offset);
   color: var(--pg-cream);
   position: relative;
   z-index: 2;
@@ -267,7 +264,6 @@ a.pg-group:hover { border-color: var(--pg-accent); }
   .pg-leader, .pg-leader--full { grid-template-columns: 220px 1fr; gap: 36px; }
 }
 @media (max-width: 720px) {
-  .pg-root { --pg-header-offset: 96px; }
   .pg-section { padding: 64px 0; }
   .pg-subnav__inner { flex-direction: column; align-items: flex-start; gap: 10px; }
   .pg-subnav__desc { display: none; }

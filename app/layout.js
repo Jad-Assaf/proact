@@ -3,6 +3,7 @@ import "./globals.css";
 import "./modern.css";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
+import ProActOnly from "../components/ProActOnly";
 import StructuredData from "../components/StructuredData";
 import { organizationSchema, siteUrl, websiteSchema } from "../lib/seo";
 
@@ -53,9 +54,9 @@ export default function RootLayout({ children }) {
         <div className="site-shell">
           <div className="site-shell__glow site-shell__glow--one" />
           <div className="site-shell__glow site-shell__glow--two" />
-          <SiteHeader />
+          <ProActOnly><SiteHeader /></ProActOnly>
           <main>{children}</main>
-          <SiteFooter />
+          <ProActOnly><SiteFooter /></ProActOnly>
         </div>
       </body>
     </html>
