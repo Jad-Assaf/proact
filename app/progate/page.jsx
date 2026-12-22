@@ -1,18 +1,18 @@
 import Link from 'next/link';
-import { pillars, disciplines, guestJourney, problems, homeFaqs, leader, progate, projects } from './_lib/content';
+import { pillars, disciplines, guestJourney, problems, homeFaqs, leader, progate, projects, specialist, industries } from './_lib/content';
 import { pageMeta, organizationSchema, personSchema, breadcrumbSchema, faqSchema, webPageSchema } from './_lib/seo';
 import { JsonLd, GateMotif, Eyebrow, CtaBand, Avatar, Faqs, Tagline, BachirBadge, ProjectMark } from './_components/ui';
 
-const TITLE = 'F&B Consultancy & Management Company in Oman | ProGate';
+const TITLE = 'F&B Business Advisory, Development & Management in Oman | ProGate';
 const DESC =
-  'ProGate is an F&B consultancy and management company in Oman. From concept, feasibility and menu to licensing, operations, turnaround and franchising. Led by Ziad E. Slailaty, Partner & CEO.';
+  'ProGate is an integrated F&B business advisory, development and management company in Oman: tenders, financial modelling, due diligence, concept to launch, operations, turnaround, facilities management and franchising. Led by Ziad E. Slailaty, Partner & CEO.';
 
 export const metadata = pageMeta({
   path: '',
   title: TITLE,
-  ogTitle: 'F&B Consultancy & Management in Oman',
+  ogTitle: 'Integrated F&B Advisory, Development & Management',
   description: DESC,
-  keywords: ['F&B consultancy Oman', 'F&B management company Oman', 'restaurant consultant Muscat', 'restaurant management Oman', 'F&B franchise Oman', 'food and beverage consultancy GCC', 'ProGate'],
+  keywords: ['F&B business advisory Oman', 'F&B consultancy Oman', 'F&B management company Oman', 'catering tender consultant Oman', 'F&B due diligence', 'restaurant turnaround Oman', 'facilities management F&B Oman', 'interim management Oman', 'food manufacturing consultancy Oman', 'F&B franchise Oman', 'ProGate'],
 });
 
 export default function ProGateHome() {
@@ -33,14 +33,14 @@ export default function ProGateHome() {
         <GateMotif className="pg-hero__motif" />
         <div className="pg-container pg-hero__grid">
           <div className="pg-hero__copy">
-            <Eyebrow light>F&amp;B Consultancy &amp; Management</Eyebrow>
+            <Eyebrow light>F&amp;B Business Advisory, Development &amp; Management</Eyebrow>
             <h1 className="pg-hero__title">
-              The F&amp;B Consultancy in Oman That Takes You <em>From Concept to Operations</em>
+              Integrated F&amp;B Business Advisory, Development and Management <em>in Oman</em>
             </h1>
             <p className="pg-hero__lead">
-              Great food is not enough. ProGate builds, runs and grows food and beverage businesses with the
-              discipline the sector is missing: real feasibility, costed menus, trained teams, working systems and
-              operators who stay accountable after opening day.
+              More than a restaurant consultancy. ProGate advises, builds and runs food and beverage businesses
+              across Oman and the GCC: from tenders, financial models and due diligence to concept, launch,
+              operations, turnaround and facilities, led by operators who stay accountable for results.
             </p>
             <div className="pg-hero__actions">
               <Link href="/progate/contact" className="pg-btn pg-btn--accent">Start a conversation</Link>
@@ -65,10 +65,10 @@ export default function ProGateHome() {
         <div className="pg-container pg-split">
           <div>
             <Eyebrow>The Problem</Eyebrow>
-            <h2 className="pg-h2">Why so many F&amp;B businesses in Oman struggle</h2>
+            <h2 className="pg-h2">Where F&amp;B value is lost in Oman</h2>
             <p className="pg-muted">
-              The market is growing fast, but professionalism has not kept up. Most problems we see were built in
-              long before the first complaint.
+              The sector is growing fast, but professionalism has not kept up. Most of the value we see lost was
+              decided long before the first complaint, in a feasibility, a tender, a contract or an investment.
             </p>
           </div>
           <ol className="pg-numlist">
@@ -87,13 +87,13 @@ export default function ProGateHome() {
         <div className="pg-container">
           <div className="pg-head">
             <Eyebrow>What We Do</Eyebrow>
-            <h2 className="pg-h2">Three practice areas. One accountable team.</h2>
+            <h2 className="pg-h2">Four practice areas. One accountable team.</h2>
             <p className="pg-muted">
-              We structure our work so you can start where you are: building something new, improving what you run,
-              or growing beyond it.
+              Start where you are: making a decision, building something new, improving what you run, or growing
+              beyond it.
             </p>
           </div>
-          <div className="pg-cards3">
+          <div className="pg-cards2">
             {pillars.map((p) => (
               <article key={p.slug} className="pg-card">
                 <span className="pg-card__n">{p.n}</span>
@@ -109,12 +109,52 @@ export default function ProGateHome() {
         </div>
       </section>
 
+      {/* SPECIALIST SERVICES */}
+      <section className="pg-section">
+        <div className="pg-container">
+          <div className="pg-head">
+            <Eyebrow>Beyond the Restaurant</Eyebrow>
+            <h2 className="pg-h2">Specialist services for the wider F&amp;B and FM ecosystem</h2>
+            <p className="pg-muted">
+              What sets ProGate apart from a traditional restaurant consultancy: advisory and management services for
+              investors, public bodies, caterers, facilities managers and food producers.
+            </p>
+          </div>
+          <div className="pg-spec">
+            {specialist.map((s, i) => (
+              <Link key={s.t} href={`/progate/services/${s.pillar}`} className="pg-spec__item">
+                <span className="pg-spec__n">{String(i + 1).padStart(2, '0')}</span>
+                <h3>{s.t}</h3>
+                <p>{s.d}</p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* INDUSTRIES */}
+      <section className="pg-section pg-section--alt">
+        <div className="pg-container pg-split">
+          <div>
+            <Eyebrow>Industries</Eyebrow>
+            <h2 className="pg-h2">Who we work with</h2>
+            <p className="pg-muted">
+              Our leadership has run hospitality, catering, facilities and healthcare operations across the GCC, so
+              we work well beyond high-street restaurants.
+            </p>
+          </div>
+          <ul className="pg-industries">
+            {industries.map((x) => <li key={x}>{x}</li>)}
+          </ul>
+        </div>
+      </section>
+
       {/* JOURNEY */}
       <section className="pg-section pg-section--dark">
         <div className="pg-container">
           <div className="pg-head pg-head--light">
-            <Eyebrow light>The ProGate Journey</Eyebrow>
-            <h2 className="pg-h2">Eleven disciplines, from the first idea to the next outlet</h2>
+            <Eyebrow light>The Development Journey</Eyebrow>
+            <h2 className="pg-h2">Eleven stages, from the first idea to the next outlet</h2>
             <p>
               Use the whole journey or only the stages you need. Branding is delivered with ProAct and launches with{' '}
               <a href="https://mangusteen.com" target="_blank" rel="noopener noreferrer" className="pg-inline-link">Mangusteen</a>, our event management and activation partner.
@@ -168,7 +208,7 @@ export default function ProGateHome() {
               <Eyebrow>Selected Work</Eyebrow>
               <h2 className="pg-h2">Projects</h2>
             </div>
-            <div className="pg-cards2">
+            <div className="pg-cards3">
               {projects.map((pr) => (
                 <Link key={pr.slug} href={`/progate/projects#${pr.slug}`} className="pg-project-card">
                   <ProjectMark project={pr} />

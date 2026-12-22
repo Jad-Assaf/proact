@@ -135,7 +135,7 @@ export default async function PillarPage({ params }) {
       <section className="pg-section pg-section--alt">
         <div className="pg-container">
           <div className="pg-head"><Eyebrow>Also from ProGate</Eyebrow></div>
-          <div className="pg-cards2">
+          <div className="pg-cards3">
             {others.map((o) => (
               <Link key={o.slug} href={`/progate/services/${o.slug}`} className="pg-card pg-card--link">
                 <span className="pg-card__n">{o.n}</span>

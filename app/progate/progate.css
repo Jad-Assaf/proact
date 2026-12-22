@@ -39,6 +39,7 @@
 /* ---------- Sub navigation ---------- */
 .pg-subnav {
   background: var(--pg-dark);
+  padding-top: 10px;
   color: var(--pg-cream);
   position: relative;
   z-index: 2;
@@ -140,7 +141,7 @@
 /* Cards */
 .pg-cards3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .pg-cards2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
-.pg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+.pg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
 .pg-card {
   display: flex; flex-direction: column; padding: 32px; background: var(--pg-surface);
   border: 1px solid var(--pg-line); border-radius: var(--pg-radius); box-shadow: 0 8px 28px rgba(35, 31, 32, 0.04);
@@ -318,3 +319,31 @@ a.pg-group:hover { border-color: var(--pg-accent); }
 .pg-inline-link { color: var(--pg-accent) !important; font-weight: 700; text-decoration: none; }
 .pg-inline-link:hover { text-decoration: underline; }
 .pg-project-card .pg-project__mark strong { font-size: 19px; letter-spacing: 0.24em; margin-right: -0.24em; }
+
+/* ---------- Specialist services ---------- */
+.pg-spec { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.pg-spec__item { display: flex; flex-direction: column; gap: 10px; padding: 24px; text-decoration: none; background: var(--pg-surface); border: 1px solid var(--pg-line); border-radius: var(--pg-radius); transition: border-color 0.2s, transform 0.2s; }
+.pg-spec__item:hover { border-color: var(--pg-accent); transform: translateY(-2px); }
+.pg-spec__n { font-family: var(--pg-head); font-weight: 700; color: var(--pg-accent); font-size: 14px; }
+.pg-spec__item h3 { font-size: 17px; line-height: 1.25; }
+.pg-spec__item p { font-size: 14px; color: var(--pg-muted); }
+
+/* ---------- Industries ---------- */
+.pg-industries { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.pg-industries li { padding: 16px 18px 16px 44px; position: relative; background: var(--pg-surface); border: 1px solid var(--pg-line); border-radius: var(--pg-radius-sm); font-weight: 600; font-size: 15px; }
+.pg-industries li::before { content: ''; position: absolute; left: 18px; top: 50%; width: 12px; height: 12px; margin-top: -6px; border-radius: 50% 50% 2px 2px; background: var(--pg-accent); }
+
+/* ---------- Project logos & highlights ---------- */
+.pg-project-card { grid-template-columns: 1fr; }
+.pg-project-card .pg-project__mark { min-height: 170px; height: auto; }
+.pg-project-card > .pg-project__logo { width: 100%; height: 170px; object-fit: contain; background: #ffffff; padding: 18px; border-bottom: 1px solid var(--pg-line); }
+.pg-project__visual .pg-project__logo { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #ffffff; padding: 36px; border: 1px solid var(--pg-line); border-radius: var(--pg-radius); }
+.pg-highlight { display: inline-block; margin: -4px 0 16px !important; padding: 6px 14px; border-radius: 999px; background: var(--pg-accent-soft); color: var(--pg-link); font-weight: 700; font-size: 14px; }
+
+@media (max-width: 1024px) {
+  .pg-spec { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 720px) {
+  .pg-spec, .pg-industries { grid-template-columns: 1fr; }
+}
+.pg-project-card .pg-project__mark { height: 170px; min-height: 170px; padding: 0 24px; }

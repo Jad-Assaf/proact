@@ -14,7 +14,7 @@ export default function SubNav() {
       <div className="pg-container pg-subnav__inner">
         <Link href="/progate" className="pg-subnav__brand" aria-label="ProGate home">
           <Logo />
-          <span className="pg-subnav__desc">F&amp;B Consultancy &amp; Management</span>
+          <span className="pg-subnav__desc">F&amp;B Advisory, Development &amp; Management</span>
         </Link>
         <nav aria-label="ProGate" className="pg-subnav__nav">
           {subnav.map((item) => (

@@ -5,7 +5,7 @@ import ContactForm from './ContactForm';
 
 const TITLE = 'Contact ProGate | F&B Consultancy in Muscat, Oman';
 const DESC =
-  'Talk to ProGate about a new F&B concept, a feasibility study, operations management, a turnaround, or franchising in Oman. Based in Madinat Al Irfan, Muscat.';
+  'Talk to ProGate about F&B advisory, a tender, due diligence, a new concept, operations or facilities management, a turnaround, interim management or franchising in Oman. Based in Madinat Al Irfan, Muscat.';
 
 export const metadata = pageMeta({
   path: '/contact',

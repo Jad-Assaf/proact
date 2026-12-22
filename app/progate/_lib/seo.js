@@ -22,7 +22,7 @@ export function pageMeta({ path = '', title, description, keywords = [], ogTitle
       images: [{ url: og, width: 1200, height: 630, alt: title }],
     },
     twitter: { card: 'summary_large_image', title, description, images: [og] },
-    robots: { index: false, follow: true },
+    robots: { index: true, follow: true },
   };
 }
 
@@ -37,7 +37,7 @@ export function organizationSchema() {
     alternateName: 'ProGate F&B',
     url: abs(),
     description:
-      'F&B consultancy and management company in Oman, covering concept, development, operations, turnaround, franchising and own brands.',
+      'Integrated F&B business advisory, development and management company in Oman, covering tenders, financial modelling, due diligence, concept to launch, operations, turnaround, facilities management, interim management, franchising and own brands.',
     slogan: progate.tagline,
     email: progate.email,
     telephone: progate.phone.replace(/\s/g, ''),
@@ -45,7 +45,7 @@ export function organizationSchema() {
     logo: `${SITE_URL}/progate/progate-logo.svg`,
     address: { '@type': 'PostalAddress', ...progate.addressParts },
     areaServed: progate.areaServed,
-    knowsAbout: ['F&B consultancy', 'Restaurant development', 'F&B operations management', 'Restaurant turnaround', 'Franchise development', 'Menu engineering', 'Kitchen design', 'HACCP'],
+    knowsAbout: ['F&B business advisory', 'F&B tender preparation and evaluation', 'Financial modelling', 'Operational due diligence', 'Contract catering strategy', 'Facilities management', 'Food manufacturing and product costing', 'Interim executive management', 'Restaurant development', 'F&B operations management', 'Business turnaround', 'Franchise development', 'Menu engineering', 'HACCP'],
     parentOrganization: { '@type': 'Organization', name: progate.group },
     sameAs: [],
     employee: { '@id': PERSON_ID },

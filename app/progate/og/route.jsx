@@ -8,7 +8,7 @@ export const runtime = 'edge';
 
 export async function GET(req) {
   const { searchParams, origin } = new URL(req.url);
-  const title = (searchParams.get('title') || 'F&B Consultancy & Management in Oman').slice(0, 90);
+  const title = (searchParams.get('title') || 'Integrated F&B Advisory, Development & Management').slice(0, 90);
   const logo = `${origin}/progate/progate-logo-light.svg`;
   const icon = `${origin}/progate/progate-icon.svg`;
 
@@ -26,7 +26,7 @@ export async function GET(req) {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={logo} width={331} height={95} alt="ProGate" />
         <div style={{ display: 'flex', flexDirection: 'column', maxWidth: 800 }}>
-          <div style={{ fontSize: 22, color: '#F15A29', letterSpacing: 4, textTransform: 'uppercase', marginBottom: 18, fontWeight: 700 }}>F&amp;B Consultancy &amp; Management</div>
+          <div style={{ fontSize: 22, color: '#F15A29', letterSpacing: 4, textTransform: 'uppercase', marginBottom: 18, fontWeight: 700 }}>F&amp;B Business Advisory, Development &amp; Management</div>
           <div style={{ fontSize: 62, fontWeight: 800, lineHeight: 1.08 }}>{title}</div>
         </div>
         <div style={{ display: 'flex', alignItems: 'center', fontSize: 24, color: 'rgba(255,255,255,0.7)' }}>

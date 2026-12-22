@@ -1,19 +1,19 @@
 import Link from 'next/link';
-import { pillars, disciplines } from '../_lib/content';
+import { pillars } from '../_lib/content';
 import { pageMeta, organizationSchema, breadcrumbSchema, webPageSchema, ORG_ID } from '../_lib/seo';
 import { JsonLd, Eyebrow, CtaBand, Breadcrumbs } from '../_components/ui';
 import { abs } from '../_lib/content';
 
-const TITLE = 'F&B Consulting & Management Services in Oman | ProGate';
+const TITLE = 'F&B Advisory, Consulting & Management Services in Oman | ProGate';
 const DESC =
-  'All ProGate F&B services in Oman: feasibility studies, concept creation, menu engineering, kitchen design, licensing and HACCP, supply chain, training, launch, operations management, turnaround and franchising.';
+  'All ProGate F&B services in Oman: tender preparation and evaluation, financial modelling, due diligence, contract catering strategy, food manufacturing costing, feasibility and concept to launch, operations management, turnaround, facilities management, interim management and franchising.';
 
 export const metadata = pageMeta({
   path: '/services',
   title: TITLE,
   ogTitle: 'F&B Services in Oman',
   description: DESC,
-  keywords: ['F&B services Oman', 'restaurant consulting services Oman', 'menu engineering Oman', 'HACCP consultant Oman', 'restaurant licensing Oman', 'F&B training Oman'],
+  keywords: ['F&B services Oman', 'F&B advisory services Oman', 'catering tender preparation Oman', 'F&B due diligence', 'restaurant consulting services Oman', 'menu engineering Oman', 'HACCP consultant Oman', 'facilities management F&B Oman', 'interim management F&B'],
 });
 
 export default function ServicesPage() {
@@ -42,10 +42,10 @@ export default function ServicesPage() {
         <div className="pg-container">
           <Breadcrumbs items={[{ name: 'Services' }]} />
           <Eyebrow light>Services</Eyebrow>
-          <h1 className="pg-hero__title">F&amp;B Services in Oman, from Concept to Operations</h1>
+          <h1 className="pg-hero__title">F&amp;B Advisory, Development and Management Services in Oman</h1>
           <p className="pg-hero__lead">
-            Eleven disciplines organised in three practice areas. Engage us for one stage, or for the full journey
-            with a single accountable team.
+            Four practice areas covering the full life of an F&amp;B business: the decision, the build, the operation
+            and the growth. Engage us for one service, or for the whole journey with a single accountable team.
           </p>
         </div>
       </section>
@@ -81,7 +81,7 @@ export default function ServicesPage() {
       <section className="pg-section pg-section--dark">
         <div className="pg-container pg-center">
           <Eyebrow light>Built progressively</Eyebrow>
-          <h2 className="pg-h2">{disciplines.length} disciplines, one standard</h2>
+          <h2 className="pg-h2">Four practice areas, one standard</h2>
           <p className="pg-narrow">
             We would rather do fewer things to an exceptional standard than promise everything at once. Every
             engagement starts with a clear scope, agreed deliverables and measurable outcomes.
